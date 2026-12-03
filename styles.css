@@ -5,6 +5,8 @@
   --roast: #6b3f26;
   --leaf: #3f6b4a;
   --muted: #7a6656;
+  --verde: #1F4D3A; /* Verde Refugio (marca) */
+  --lima: #C2DA6B;  /* Lima Cumbre (marca) */
   --wa: #15803d; /* 5:1 con texto blanco (AA) */
   --radius: 14px;
 }
@@ -18,7 +20,7 @@ body {
   color: var(--coffee);
   line-height: 1.6;
 }
-h1, h2, h3, .logo { font-family: Fraunces, Georgia, serif; line-height: 1.15; }
+h1, h2, h3 { font-family: Fraunces, Georgia, serif; line-height: 1.15; }
 a { color: inherit; }
 
 .nav {
@@ -29,8 +31,13 @@ a { color: inherit; }
   backdrop-filter: blur(6px);
   border-bottom: 1px solid #e6dccd;
 }
-.logo { font-size: 1.4rem; font-weight: 700; text-decoration: none; margin: 0; }
-.logo span { color: var(--leaf); }
+.logo { display: inline-flex; align-items: center; gap: 10px; color: var(--verde); text-decoration: none; }
+.logo-mark { width: 44px; height: auto; display: block; flex: none; }
+.logo-word, .footer-brand { display: flex; flex-direction: column; align-items: center; line-height: 1; }
+.logo-name { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 1.45rem; letter-spacing: .04em; }
+.logo-cafe { font-family: Montserrat, 'Segoe UI', sans-serif; font-weight: 500; font-size: .6rem; letter-spacing: .55em; margin: 4px 0 0 .55em; }
+.logo:focus-visible { outline: 3px solid var(--leaf); outline-offset: 4px; border-radius: 6px; }
+@media (max-width: 480px) { .logo-word { display: none; } .logo-mark { width: 40px; } } /* en celular, solo el símbolo: el menú necesita el espacio */
 .nav nav { display: flex; gap: 20px; }
 .nav nav a { text-decoration: none; font-weight: 500; font-size: .95rem; }
 .nav nav a:hover { color: var(--leaf); }
@@ -103,7 +110,6 @@ a { color: inherit; }
 .facts li { display: flex; justify-content: space-between; border-bottom: 1px solid #e6dccd; padding-bottom: 8px; }
 
 .footer { background: var(--coffee); color: var(--cream); text-align: center; padding: 10vh 5vw 5vh; }
-.footer .logo { font-size: 2rem; }
 .footer .small { margin-top: 3rem; font-size: .85rem; opacity: .7; }
 
 .wa-float {
@@ -125,9 +131,11 @@ a { color: inherit; }
 }
 
 /* Fotos reales */
-.logo img { height: 44px; display: block; }
 .hero-img, .origen-img { width: 100%; object-fit: cover; border-radius: var(--radius); display: block; }
-.footer-logo { width: 220px; border-radius: var(--radius); }
+.footer-brand { color: var(--cream); margin: 0 auto 1.5rem; }
+.footer-mark { width: 92px; height: auto; color: var(--lima); margin-bottom: 14px; }
+.footer-brand .logo-name { font-size: 2.2rem; }
+.footer-brand .logo-cafe { font-size: .85rem; margin-top: 8px; }
 .footer a:not(.btn) { color: var(--cream); }
 .lead a { color: var(--leaf); font-weight: 600; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
