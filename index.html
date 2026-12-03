@@ -41,6 +41,7 @@
           <p class="badge"><b class="b-size">250 g</b><span class="b-price">$25.000</span></p>
           <p class="strip">Tostión media · Notas a caramelo y naranja</p>
           <div class="dots" role="group" aria-label="Fotos del producto"></div>
+          <button type="button" class="pause" aria-pressed="false" aria-label="Pausar fotos"><svg class="i-pause" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><svg class="i-play" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg></button>
         </div>
         <h3>Café tostado molido</h3>
         <p>Listo para preparar en tu cafetera favorita.</p>
@@ -49,8 +50,17 @@
           <label><input type="radio" name="molido-size" value="250 g" checked> 250 g</label>
           <label><input type="radio" name="molido-size" value="500 g"> 500 g</label>
         </fieldset>
-        <label class="qty">Cantidad <input type="number" min="1" max="50" value="1"></label>
+        <div class="qty">
+          <label for="molido-qty">Cantidad</label>
+          <div class="stepper">
+            <button type="button" class="step" data-step="-1" aria-label="Quitar una bolsa"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+            <input id="molido-qty" type="number" inputmode="numeric" min="1" max="50" value="1">
+            <button type="button" class="step" data-step="1" aria-label="Agregar una bolsa"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+          </div>
+        </div>
+        <p class="qty-msg" aria-live="polite"></p>
         <p class="price"><span class="unit">$25.000</span> COP <small>· Total <b class="total">$25.000</b></small></p>
+        <p class="ship">Envío a toda Colombia. El costo según tu ciudad te lo confirmamos por WhatsApp.</p>
         <button class="btn wa" type="button">Pedir por WhatsApp</button>
       </article>
 
@@ -61,6 +71,7 @@
           <p class="badge"><b class="b-size">250 g</b><span class="b-price">$25.000</span></p>
           <p class="strip">Tostión media · Notas a caramelo y naranja</p>
           <div class="dots" role="group" aria-label="Fotos del producto"></div>
+          <button type="button" class="pause" aria-pressed="false" aria-label="Pausar fotos"><svg class="i-pause" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><svg class="i-play" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg></button>
         </div>
         <h3>Café tostado en grano</h3>
         <p>Grano entero para moler al momento y conservar todo su aroma.</p>
@@ -69,8 +80,17 @@
           <label><input type="radio" name="grano-size" value="250 g" checked> 250 g</label>
           <label><input type="radio" name="grano-size" value="500 g"> 500 g</label>
         </fieldset>
-        <label class="qty">Cantidad <input type="number" min="1" max="50" value="1"></label>
+        <div class="qty">
+          <label for="grano-qty">Cantidad</label>
+          <div class="stepper">
+            <button type="button" class="step" data-step="-1" aria-label="Quitar una bolsa"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+            <input id="grano-qty" type="number" inputmode="numeric" min="1" max="50" value="1">
+            <button type="button" class="step" data-step="1" aria-label="Agregar una bolsa"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+          </div>
+        </div>
+        <p class="qty-msg" aria-live="polite"></p>
         <p class="price"><span class="unit">$25.000</span> COP <small>· Total <b class="total">$25.000</b></small></p>
+        <p class="ship">Envío a toda Colombia. El costo según tu ciudad te lo confirmamos por WhatsApp.</p>
         <button class="btn wa" type="button">Pedir por WhatsApp</button>
       </article>
     </div>
